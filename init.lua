@@ -1,1 +1,1 @@
-require("ishanlearnsprog")
+require("nvimc")

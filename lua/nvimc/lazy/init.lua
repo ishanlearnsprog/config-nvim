@@ -12,20 +12,16 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
         os.exit(1)
     end
 end
+
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
     spec = {
-        { import = "ishanlearnsprog.plugins" }
-    },
-    defaults = {
-        version = false,
-        lazy = false
+        { import = "nvimc.lazy.plugin" }
     },
     checker = {
         notify = false
-    },
+    }
 })
 
--- plugin settings
-vim.cmd.colorscheme "catppuccin-mocha"
+require("nvimc.lazy.setting")
